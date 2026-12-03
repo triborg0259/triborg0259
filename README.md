@@ -1,13 +1,5 @@
-# Hi, I'm Thomas Tumini
+<img src="assets/studio.svg" width="100%" alt="Thomas Tumini. I'm building Selftrained, agentic AI for hard planning problems. Managers ask in chat and get a shift plan they can review.">
 
-Founder of [Selftrained](https://selftrained.com): agentic AI for hard planning problems.
+<a href="https://selftrained.com"><img src="assets/selftrained.svg" width="49.5%" alt="Selftrained: ask in chat, get the week planned, and review it."></a>&nbsp;<a href="https://github.com/triborg0259/proof-pursuit"><img src="assets/proof-pursuit.svg" width="49.5%" alt="Proof Pursuit: AI proofs, two judges, and a person says yes."></a>
 
-Managers write what they need in chat and get a shift plan they can review.
-
-### Public work
-
-**[Proof Pursuit](https://github.com/triborg0259/proof-pursuit)**: AI agents that work on math problems. Every proof is checked by two judges, the code is run again, and a person approves the result.
-
-Most of my work is in private repositories.
-
-[selftrained.com](https://selftrained.com)
+<img src="assets/year.svg" width="100%" alt="My last year on GitHub, drawn as a game level. One block is one week.">
